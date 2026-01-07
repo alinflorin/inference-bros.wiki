@@ -11,6 +11,6 @@ Example for local:
 https://grafana.local.inferencebros.com
 
 Examples for Stalpeni:
-https://grafana.stalpeni.inferencebros.com - monitoring and alerting software
-https://headlamp.stalpeni.inferencebros.com - k3s management
-https://longhorn.stalpeni.inferencebros.com - PVC management
+https://grafana.stalpeni.inferencebros.com - monitoring and alerting software  
+https://headlamp.stalpeni.inferencebros.com - k3s management  
+https://longhorn.stalpeni.inferencebros.com - PVC management  
