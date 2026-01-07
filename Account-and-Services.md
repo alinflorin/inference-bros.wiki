@@ -29,3 +29,4 @@ Installed software on k3s:
 - grafana - nice ui for logging, monitoring and alerting
 - headlamp - k8s management dashboard
 - oauth2-proxy - shared instance to protect open UIs like longhorn
+- KServe - vLLM runner - TODO
