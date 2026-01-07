@@ -1,0 +1,4 @@
+Google Drive - secret files - https://drive.google.com/drive/folders/1M8WCE3i4FGNXZ1uMWLwcyquWPW4AF9pN  
+TerraForm Cloud - state files for infra - https://app.terraform.io/app/inference-bros/workspaces  
+CloudFlare - DNS management for inferencebros.com - https://dash.cloudflare.com/f159b7db29dec75259ced7d4ad1c4a18/inferencebros.com/dns/records  
+Slack - comms and alerts - https://inferencebros.slack.com/  
