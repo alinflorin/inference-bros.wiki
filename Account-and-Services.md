@@ -4,9 +4,9 @@ CloudFlare - DNS management for inferencebros.com - https://dash.cloudflare.com/
 Domain management - TODO
 Slack - comms and alerts - https://inferencebros.slack.com/  
 
-All hosted services in k3s are using Dex IdP. You all have your own IdP credentials.
-URLs: <service>.<location>.inferencebros.com
-
+All hosted services in k3s are using Dex IdP. You all have your own IdP credentials.  
+URLs: serviceName.locationName.inferencebros.com  
+  
 Example for local:  
 https://grafana.local.inferencebros.com
 
