@@ -4,6 +4,10 @@ CloudFlare - DNS management for inferencebros.com - https://dash.cloudflare.com/
 Domain management - TODO
 Slack - comms and alerts - https://inferencebros.slack.com/  
 
+
+K3S - https://k3s.locationName.inferencebros.com:6443  
+See repo readme for kubeconfig.  
+
 All hosted services in k3s are using Dex IdP. You all have your own IdP credentials.  
 URLs: serviceName.locationName.inferencebros.com  
   
