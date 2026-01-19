@@ -31,12 +31,12 @@ Installed software on k3s:
 - ingress-nginx - entrypoint
 - cert-manager + letsencrypt issuer + self signed issuer - SSL certs
 - dex IdP - internal identity provider
-- kube-prometheus-stack: prometheus operator, prometheus, alertmanager - metrics, alerting
-- loki - log store
-- promtail - log reader daemon
-- grafana - nice ui for logging, monitoring and alerting
-- headlamp - k8s management dashboard
-- oauth2-proxy - shared instance to protect open UIs like longhorn, bifrost  
-- KubeAI - vLLM runner
+- kube-prometheus-stack: prometheus operator, prometheus, alertmanager - metrics, alerting  
+- loki - log store  
+- promtail - log reader daemon  
+- grafana - nice ui for logging, monitoring and alerting  
+- headlamp - k8s management dashboard  
+- oauth2-proxy - shared instance to protect open UIs like longhorn, bifrost    
+- KubeAI - vLLM runner  
 - Bifrost - LLM Gateway  
 - KMM - openrouter specific endpoints  
