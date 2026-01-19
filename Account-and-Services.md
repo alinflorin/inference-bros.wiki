@@ -20,7 +20,7 @@ https://headlamp.stalpeni.inferencebros.com - k3s management
 https://longhorn.stalpeni.inferencebros.com - PVC management  
 https://prometheus.stalpeni.inferencebros.com  
 https://alertmanager.stalpeni.inferencebros.com  
-https://bifrost.stalpeni.inferencebros.com  - LLM gateway
+https://bifrost.stalpeni.inferencebros.com  - LLM gateway  
 https://kmm.stalpeni.inferencebros.com  - OpenRouter specific endpoints  
 
 
