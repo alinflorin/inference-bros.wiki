@@ -18,6 +18,10 @@ Examples for Stalpeni:
 https://grafana.stalpeni.inferencebros.com - monitoring and alerting software  
 https://headlamp.stalpeni.inferencebros.com - k3s management  
 https://longhorn.stalpeni.inferencebros.com - PVC management  
+https://prometheus.stalpeni.inferencebros.com  
+https://alertmanager.stalpeni.inferencebros.com  
+https://bifrost.stalpeni.inferencebros.com  - LLM gateway
+
 
 
 Installed software on k3s:  
@@ -33,4 +37,5 @@ Installed software on k3s:
 - grafana - nice ui for logging, monitoring and alerting
 - headlamp - k8s management dashboard
 - oauth2-proxy - shared instance to protect open UIs like longhorn
-- KServe - vLLM runner - TODO
+- KubeAI - vLLM runner
+- Bifrost - LLM Gateway  
