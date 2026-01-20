@@ -50,7 +50,7 @@ metadata:
   name: qwen-25-05b
   namespace: kubeai
   annotations:
-    openrouter.ai/data: |
+    openrouter.ai/json: |
       {
         "id": "qwen-25-05b",
         "hugging_face_id": "qwen-25-05b",
