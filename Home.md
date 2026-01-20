@@ -107,4 +107,4 @@ spec:
 
 
 ## OpenRouter endpoint
-Available at https://kmm.local.inferencebros.com/api/openrouter/models  
+Available unauthenticated at https://kmm.local.inferencebros.com/public/api/openrouter/models  
