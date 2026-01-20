@@ -58,14 +58,14 @@ metadata:
     openrouter.ai/json: |
       {
         "id": "qwen-25-05b",
-        "hugging_face_id": "",
+        "hugging_face_id": "Qwen/Qwen2.5-0.5B",
         "name": "qwen-25-05b",
         "created": 1690502400,
-        "input_modalities": ["text", "image", "file"],
-        "output_modalities": ["text", "image", "file"],
-        "quantization": "fp8",
-        "context_length": 1000000,
-        "max_output_length": 128000,
+        "input_modalities": ["text"],
+        "output_modalities": ["text"],
+        "quantization": "bf16",
+        "context_length": 32768,
+        "max_output_length": 8000,
         "pricing": {
             "prompt": "0.000008",
             "completion": "0.000024",
@@ -78,9 +78,7 @@ metadata:
         "supported_features": [
             "tools",
             "json_mode",
-            "structured_outputs",
-            "web_search",
-            "reasoning"
+            "structured_outputs"
         ],
         "description": "qwen-25-05b",
         "openrouter": {
