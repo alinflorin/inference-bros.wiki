@@ -94,7 +94,7 @@ spec:
   features: [TextGeneration]
   url: ollama://qwen2.5:0.5b
   engine: OLlama
-  resourceProfile: cpu:2
+  resourceProfile: cpu:1
   minReplicas: 1
   replicas: 1
 ```
