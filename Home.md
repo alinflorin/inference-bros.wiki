@@ -85,7 +85,7 @@ metadata:
             },
             "datacenters": [
               {
-                "country_code": "RO" // `Iso3166Alpha2Code`
+                "country_code": "RO"
               }
             ]
           }
