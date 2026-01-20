@@ -21,7 +21,6 @@ https://longhorn.stalpeni.inferencebros.com - PVC management
 https://prometheus.stalpeni.inferencebros.com  
 https://alertmanager.stalpeni.inferencebros.com  
 https://bifrost.stalpeni.inferencebros.com  - LLM gateway  
-https://kmm.stalpeni.inferencebros.com  - OpenRouter specific endpoints  
 
 
 Installed software on k3s:  
@@ -39,4 +38,3 @@ Installed software on k3s:
 - oauth2-proxy - shared instance to protect open UIs like longhorn, bifrost    
 - KubeAI - vLLM runner  
 - Bifrost - LLM Gateway  
-- KMM - openrouter specific endpoints  
