@@ -21,7 +21,7 @@ Google Drive link: https://drive.google.com/drive/folders/1M8WCE3i4FGNXZ1uMWLwcy
 - Boot it, run ifconfig and take note of the IP. Add the IP to the terraform input file in the servers section.
 - Add another IP for kube_vip in terraform.tfvars, any free IP on your network.
 - Set metallb_range to a free range of IPs in your LAN
-- Edit your hosts file on dev machine AND VM!!! and add: k3s.local.inferencebros.com -> k3s vip, kubeai/alertmanager/prometheus/bifrost/bifrost-insecure/longhorn/dex/oauth2-proxy/grafana/etc .local.inferencebros.com -> nginx metallb ip.
+- Edit your hosts file on dev machine AND VM!!! and add: k3s.local.inferencebros.com -> k3s vip, alertmanager/prometheus/bifrost/bifrost-insecure/longhorn/dex/oauth2-proxy/grafana/etc .local.inferencebros.com -> nginx metallb ip.
 
 ```
 192.168.1.252 k3s.local.inferencebros.com
@@ -32,7 +32,6 @@ Google Drive link: https://drive.google.com/drive/folders/1M8WCE3i4FGNXZ1uMWLwcy
 192.168.1.240 alertmanager.local.inferencebros.com
 192.168.1.240 prometheus.local.inferencebros.com
 192.168.1.240 longhorn.local.inferencebros.com
-192.168.1.240 kubeai.local.inferencebros.com
 192.168.1.240 bifrost.local.inferencebros.com
 192.168.1.240 bifrost-insecure.local.inferencebros.com # dev purposes
 ```
@@ -54,42 +53,6 @@ kind: Model
 metadata:
   name: qwen-25-05b
   namespace: kubeai
-  annotations:
-    openrouter.ai/json: |
-      {
-        "id": "qwen-25-05b",
-        "hugging_face_id": "Qwen/Qwen2.5-0.5B",
-        "name": "qwen-25-05b",
-        "created": 1690502400,
-        "input_modalities": ["text"],
-        "output_modalities": ["text"],
-        "quantization": "bf16",
-        "context_length": 32768,
-        "max_output_length": 8000,
-        "pricing": {
-            "prompt": "0.000008",
-            "completion": "0.000024",
-            "image": "0", 
-            "request": "0",
-            "input_cache_read": "0", 
-            "input_cache_write": "0"
-        },
-        "supported_sampling_parameters": ["temperature", "stop"],
-        "supported_features": [
-            "tools",
-            "json_mode",
-            "structured_outputs"
-        ],
-        "description": "qwen-25-05b",
-        "openrouter": {
-            "slug": "qwen-25-05b"
-        },
-        "datacenters": [
-            {
-            "country_code": "RO"
-            }
-        ]
-      }
 spec:
   features: [TextGeneration]
   url: ollama://qwen2.5:0.5b
@@ -99,6 +62,3 @@ spec:
   replicas: 1
 ```
 
-
-## OpenRouter endpoint  
-https://kubeai.local.inferencebros.com/openrouter/models  
