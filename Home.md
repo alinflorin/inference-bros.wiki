@@ -49,6 +49,49 @@ kind: Model
 metadata:
   name: qwen-25-05b
   namespace: kubeai
+  annotations:
+    openrouter.ai/data: |
+      {
+        "data": [
+          {
+            "id": "qwen-25-05b",
+            "hugging_face_id": "qwen-25-05b",
+            "name": "Qwen 2.5 0.5B",
+            "created": 1690502400,
+            "input_modalities": ["text", "image", "audio", "video", "file"],
+            "output_modalities": ["text"],
+            "quantization": "bf16",
+            "context_length": 4096,
+            "max_output_length": 8000,
+            "pricing": {
+              "prompt": "0.000008",
+              "completion": "0.000024",
+              "image": "0",
+              "request": "0",
+              "input_cache_read": "0",
+              "input_cache_write": "0"
+            },
+            "supported_sampling_parameters": ["temperature", "stop"],
+            "supported_features": [
+              "tools",
+              "json_mode",
+              "structured_outputs",
+              "web_search",
+              "reasoning"
+            ],
+            "description": "Qwen 2.5 0.5B model",
+            "openrouter": {
+              "slug": "qwen/qwen-25-05b"
+            },
+            "datacenters": [
+              {
+                "country_code": "RO" // `Iso3166Alpha2Code`
+              }
+            ]
+          }
+        ]
+      }
+
 spec:
   features: [TextGeneration]
   url: ollama://qwen2.5:0.5b
